@@ -94,11 +94,35 @@
 - repo: nix_unstable
   srcname: crates-tui
   visiblename: crates-tui
-  version: 0.1.25
+  version: 0.1.26
   origversion: null
-  status: outdated
+  status: newest
   summary: TUI for exploring crates.io using Ratatui
   maintainers:
     - hi@pluie.me
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: crates-tui
+  binname: crates-tui
+  visiblename: crates-tui
+  version: 0.1.7
+  origversion: 0.1.7-1
+  status: outdated
+  summary: A TUI for exploring crates.io
+  maintainers:
+    - orhun@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: crates-tui-git
+  binname: crates-tui-git
+  visiblename: crates-tui-git
+  version: 0.1.7.r0.g02f4b86
+  origversion: 0.1.7.r0.g02f4b86-1
+  status: rolling
+  summary: A TUI for exploring crates.io (git)
+  maintainers:
+    - orhun@aur
   licenses:
     - MIT
